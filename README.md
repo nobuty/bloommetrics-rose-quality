@@ -1,5 +1,5 @@
 # BloomMetrics | Rose Quality Lab
-Independent AI-assisted Data Science portfolio prototype by Tyrone Syuma, focused on rose-quality operational monitoring. All farm names, varieties, stock figures and sample/claim records are fictional; not affiliated with any employer. No live Floriday, ERP, or farm integrations.
+Data Science portfolio prototype, focused on rose-quality operational monitoring. All farm names, varieties, stock figures and sample/claim records are fictional; not affiliated with any employer. No live Floriday, ERP, or farm integrations.
 ## Run
 Open a static HTTP server pointed at this repository (for example `python -m http.server 8000`), then visit localhost. Node tests: `node test.mjs`.
 ## Workflow
